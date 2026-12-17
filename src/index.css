@@ -1,0 +1,278 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import 'katex/dist/katex.min.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #090D16;
+  color: #e2e8f0;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+
+::selection {
+  background: rgba(99, 102, 241, 0.35);
+  color: #fff;
+}
+
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background: #273244;
+  background-clip: padding-box;
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
+}
+
+html[data-theme='light'] body {
+  background: #f4f7fb;
+  color: #172033;
+}
+
+html[data-theme='light'] .theme-light {
+  background: #f4f7fb;
+  color: #172033;
+}
+
+html[data-theme='light'] .theme-light [class*="bg-[#111827]"] {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(15, 23, 42, 0.08);
+}
+
+html[data-theme='light'] .theme-light [class*="bg-[#090D16]"] {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: rgba(15, 23, 42, 0.08);
+}
+
+html[data-theme='light'] .theme-light .text-slate-100,
+html[data-theme='light'] .theme-light .text-slate-200,
+html[data-theme='light'] .theme-light .text-slate-300 {
+  color: #1e293b;
+}
+
+html[data-theme='light'] .theme-light .text-slate-400,
+html[data-theme='light'] .theme-light .text-slate-500,
+html[data-theme='light'] .theme-light .text-slate-600 {
+  color: #64748b;
+}
+
+html[data-theme='light'] aside {
+  background: rgba(248, 250, 252, 0.98) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+html[data-theme='light'] aside .text-slate-100,
+html[data-theme='light'] aside .text-slate-200,
+html[data-theme='light'] aside .text-slate-300 {
+  color: #1e293b;
+}
+
+html[data-theme='light'] header {
+  background: rgba(248, 250, 252, 0.94) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.markdown-content {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.markdown-content p {
+  margin: 0 0 0.75rem;
+}
+
+.markdown-content p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-content strong {
+  color: #f1f5f9;
+  font-weight: 700;
+}
+
+.markdown-content em {
+  color: #cbd5e1;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  margin: 0.5rem 0 0.75rem;
+  padding-left: 1.25rem;
+}
+
+.markdown-content ul {
+  list-style: disc;
+}
+
+.markdown-content ol {
+  list-style: decimal;
+}
+
+.markdown-content li {
+  margin: 0.25rem 0;
+  padding-left: 0.2rem;
+}
+
+.markdown-content blockquote {
+  margin: 0.75rem 0;
+  border-left: 3px solid rgba(129, 140, 248, 0.55);
+  border-radius: 0 0.5rem 0.5rem 0;
+  background: rgba(99, 102, 241, 0.06);
+  padding: 0.75rem 1rem;
+  color: #cbd5e1;
+}
+
+.markdown-content .inline-code,
+.markdown-content code {
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 0.35rem;
+  background: rgba(15, 23, 42, 0.72);
+  color: #a5b4fc;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88em;
+}
+
+.markdown-content .inline-code {
+  padding: 0.12rem 0.35rem;
+}
+
+.markdown-content pre {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 0.75rem;
+  background: #080c14;
+  padding: 0.85rem 1rem;
+}
+
+.markdown-content pre code {
+  border: 0;
+  background: transparent;
+  color: #cbd5e1;
+  white-space: pre;
+}
+
+.markdown-content .katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 1.25rem 0;
+  padding: 0.4rem 0;
+  border-radius: 0.75rem;
+  background: rgba(99, 102, 241, 0.035);
+  color: #e2e8f0;
+  line-height: 1.9;
+}
+
+.markdown-content .katex-display .mfrac {
+  padding: 0.12em 0.06em;
+}
+
+.markdown-content .katex-display .frac-line {
+  border-bottom-width: 0.055em;
+  margin-top: 0.08em;
+  margin-bottom: 0.08em;
+}
+
+.markdown-content .katex-display .vlist-t {
+  line-height: 1.8;
+}
+
+.markdown-content .katex {
+  font-family: "Cambria Math", "STIX Two Text", "Palatino Linotype", Palatino, serif;
+  font-size: 1.22em;
+  line-height: 1.9;
+  letter-spacing: 0.012em;
+}
+
+.markdown-content .katex-display > .katex {
+  line-height: 2;
+  font-size: 1.22em;
+  text-rendering: optimizeLegibility;
+}
+
+.markdown-content-compact .katex-display {
+  margin: 1.25rem 0;
+  padding: 0.4rem 0;
+}
+
+html[data-theme='light'] .markdown-content strong {
+  color: #0f172a;
+}
+
+html[data-theme='light'] .markdown-content em,
+html[data-theme='light'] .markdown-content blockquote {
+  color: #475569;
+}
+
+html[data-theme='light'] .markdown-content .inline-code,
+html[data-theme='light'] .markdown-content code {
+  border-color: rgba(15, 23, 42, 0.09);
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+html[data-theme='light'] .markdown-content pre {
+  border-color: rgba(15, 23, 42, 0.09);
+  background: #f1f5f9;
+}
+
+html[data-theme='light'] .markdown-content pre code,
+html[data-theme='light'] .markdown-content .katex-display {
+  color: #1e293b;
+}
+
+.course-grid-emerald,
+.course-grid-indigo,
+.course-grid-violet,
+.course-grid-amber,
+.course-grid-teal {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.035) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.course-artwork-icon {
+  opacity: 0.12;
+  filter: drop-shadow(0 12px 24px rgba(15, 23, 42, 0.32));
+}
+
+html[data-theme='light'] .course-artwork-icon {
+  opacity: 0.07;
+  filter: none;
+}
+
+html[data-theme='light'] .course-grid-emerald,
+html[data-theme='light'] .course-grid-indigo,
+html[data-theme='light'] .course-grid-violet,
+html[data-theme='light'] .course-grid-amber,
+html[data-theme='light'] .course-grid-teal {
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.055) 1px, transparent 1px);
+}
